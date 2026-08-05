@@ -152,7 +152,7 @@ header .side-icons ul li img {
     position: absolute;
     width: 255px;
     height: 217px;
-    background-image: url("/Ecommerce web/img/dots-light.svg");
+    background-image: url("img/dots-light.svg");
     background-size: contain;
     background-repeat: no-repeat;
     right: 12px;
@@ -1870,7 +1870,7 @@ blockquote .test-info::after {
         position: absolute;
         width: 255px;
         height: 217px;
-        background-image: url("/Ecommerce web/img/dots-light.svg");
+        background-image: url("img/dots-light.svg");
         background-size: contain;
         background-repeat: no-repeat;
         right: 12px;
@@ -2441,7 +2441,7 @@ blockquote .test-info::after {
         position: absolute;
         width: 255px;
         height: 217px;
-        background-image: url("/Ecommerce web/img/dots-light.svg");
+        background-image: url("img/dots-light.svg");
         background-size: contain;
         background-repeat: no-repeat;
         right: 67px;

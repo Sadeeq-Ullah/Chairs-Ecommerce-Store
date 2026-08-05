@@ -110,7 +110,7 @@ function handleCartButtonClick() {
                 const productData = { name: productName, price: productPrice, image: productImage };
 
                 localStorage.setItem("selectedProduct", JSON.stringify(productData));
-                window.location.href = "/Ecommerce web/cart.html";
+                window.location.href = "cart.html";
             });
         });
     }
@@ -194,7 +194,7 @@ function handleCheckout() {
             Prodsubtotal: subtotal ? subtotal.textContent : ""
         };
         localStorage.setItem("cartDetails", JSON.stringify(cartDetails));
-        window.location.href = "/Ecommerce web/cart_proceed.html";
+        window.location.href = "cart_proceed.html";
     });
 }
 handleCheckout();

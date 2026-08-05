@@ -105,8 +105,8 @@ async function loadComponent(selector, url) {
 }
 
 async function loadComponents() {
-    await loadComponent('header', '/Ecommerce web/components/navbar.html');
-    await loadComponent('#footer-section', '/Ecommerce web/components/footer.html');
+    await loadComponent('header', 'components/navbar.html');
+    await loadComponent('#footer-section', 'components/footer.html');
 }
 
 async function elementsLoader() {
