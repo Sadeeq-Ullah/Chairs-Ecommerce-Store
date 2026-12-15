@@ -24,9 +24,6 @@ A responsive multi-page e-commerce website built with **vanilla JavaScript**, HT
 ## 📌 Project Overview
 This e-commerce template is ideal for front-end developers, UI/UX designers, and startups that need a fast, lightweight online store.
 
-## 🔍 SEO Keywords
-e-commerce website, shopping template, product catalog, responsive storefront, JavaScript e-commerce, vanilla JS web app.
-
 ## ✨ Key Features
 
 - **Dynamic Content Rendering**: Products, services, blogs, and testimonials are injected dynamically via JavaScript, keeping the HTML clean.
